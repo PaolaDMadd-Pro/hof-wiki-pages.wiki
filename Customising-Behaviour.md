@@ -1,6 +1,14 @@
-```toc
-# This code block gets replaced with the Table Of Contents
-```
+
+* [The request pipeline](https://ukhomeofficeforms.github.io/hof-guide/HOF_Framework/customising-behaviour/#the-request-pipeline)
+* [GET Request Flow](https://ukhomeofficeforms.github.io/hof-guide/HOF_Framework/customising-behaviour/#get-request-flow)
+* [POST Request Flow](https://ukhomeofficeforms.github.io/hof-guide/HOF_Framework/customising-behaviour/#post-request-flow)
+* [Sessions](https://ukhomeofficeforms.github.io/hof-guide/HOF_Framework/customising-behaviour/#sessions)
+* [Behaviours](https://ukhomeofficeforms.github.io/hof-guide/HOF_Framework/customising-behaviour/#behaviours)
+* [Writing a behaviour](https://ukhomeofficeforms.github.io/hof-guide/HOF_Framework/customising-behaviour/#writing-a-behaviour)
+* [Configurable behaviours](https://ukhomeofficeforms.github.io/hof-guide/HOF_Framework/customising-behaviour/#configurable-behaviours)
+* [Validation behaviour](https://ukhomeofficeforms.github.io/hof-guide/HOF_Framework/customising-behaviour/#validation-behaviour)
+* [Completion behaviour](https://ukhomeofficeforms.github.io/hof-guide/HOF_Framework/customising-behaviour/#completion-behaviour)
+
 You will also see in your configuration that the `/confirm` step has an additional `behaviours` option. This defines some custom functionality for that step.
 
 "Behaviours" are used to extend the default request pipeline from the [core form controller](https://github.com/ukhomeofficeforms/hof-form-controller) with custom functionality for you app.
