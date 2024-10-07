@@ -1,5 +1,5 @@
 
-You will also see in your configuration that the `/confirm` step has an additional `behaviours` option. This defines some custom functionality for that step.
+You will also see in your configuration that the `/confirm` <code>testing</code> step has an additional `behaviours` option. This defines some custom functionality for that step.
 
 "Behaviours" are used to extend the default request pipeline from the [core form controller](https://github.com/ukhomeofficeforms/hof-form-controller) with custom functionality for you app.
 
