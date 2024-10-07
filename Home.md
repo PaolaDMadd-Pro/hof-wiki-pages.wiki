@@ -9,17 +9,9 @@ under the `Wiki How Tos` section.
 
 Use this guide as a Chrome app which you can access from your Dock anytime
 
-
 ![](https://ukhomeofficeforms.github.io/hof-guide/images/homepage/hof-guide-app.png)
-
 
 HOF Guide App
 App in Dock
-
-![](https://ukhomeofficeforms.github.io/hof-guide/images/homepage/app-in-dock.png)
-
-
-![](https://ukhomeofficeforms.github.io/hof-guide/images/homepage/app-in-dock.png)
-
 
 ![](https://ukhomeofficeforms.github.io/hof-guide/images/homepage/app-in-dock.png)
