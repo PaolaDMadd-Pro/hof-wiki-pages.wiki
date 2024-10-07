@@ -1,6 +1,3 @@
----
-title: Customising Behaviour
----
 ```toc
 # This code block gets replaced with the Table Of Contents
 ```
